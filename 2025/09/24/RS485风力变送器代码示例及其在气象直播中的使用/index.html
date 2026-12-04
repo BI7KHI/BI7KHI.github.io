@@ -9,39 +9,39 @@
 <meta name="description" content="捡来的气象站硬件 咸鱼花费200捡了一套基本的气象传感器，想着呢来作为未来中继台可以发挥的一个小职能——作为小型综合气象站使用 200大洋包含的玩意:  翻斗式降水量传感器(全新传感器价格普遍在300左右) 一个多因素百叶箱(拿来塞温湿度传感器，空气质量传感器之类) 风力变送器包含一个风速传感器(一个风勺在运输中折断，用热熔胶粘的)，风向传感器  所有的传感器均为12V供电，RS485 Modbu">
 <meta property="og:type" content="article">
 <meta property="og:title" content="RS485风力变送器代码示例及其在气象直播中的使用">
-<meta property="og:url" content="https://blog.bi7khi.xyz/2025/09/24/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8%E4%BB%A3%E7%A0%81%E7%A4%BA%E4%BE%8B%E5%8F%8A%E5%85%B6%E5%9C%A8%E6%B0%94%E8%B1%A1%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%9A%84%E4%BD%BF%E7%94%A8/index.html">
+<meta property="og:url" content="https://bi7khi.github.io/2025/09/24/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8%E4%BB%A3%E7%A0%81%E7%A4%BA%E4%BE%8B%E5%8F%8A%E5%85%B6%E5%9C%A8%E6%B0%94%E8%B1%A1%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%9A%84%E4%BD%BF%E7%94%A8/index.html">
 <meta property="og:site_name" content="Xuanna024的小破站">
 <meta property="og:description" content="捡来的气象站硬件 咸鱼花费200捡了一套基本的气象传感器，想着呢来作为未来中继台可以发挥的一个小职能——作为小型综合气象站使用 200大洋包含的玩意:  翻斗式降水量传感器(全新传感器价格普遍在300左右) 一个多因素百叶箱(拿来塞温湿度传感器，空气质量传感器之类) 风力变送器包含一个风速传感器(一个风勺在运输中折断，用热熔胶粘的)，风向传感器  所有的传感器均为12V供电，RS485 Modbu">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://blog.bi7khi.xyz/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/draw.png">
-<meta property="og:image" content="https://blog.bi7khi.xyz/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/%E7%94%B5%E8%B7%AF%E5%9C%A8%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%87%8C.jpg">
-<meta property="og:image" content="https://blog.bi7khi.xyz/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/image.png">
-<meta property="og:image" content="https://blog.bi7khi.xyz/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/image2.png">
+<meta property="og:image" content="https://bi7khi.github.io/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/draw.png">
+<meta property="og:image" content="https://bi7khi.github.io/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/%E7%94%B5%E8%B7%AF%E5%9C%A8%E5%9E%83%E5%9C%BE%E8%A2%8B%E9%87%8C.jpg">
+<meta property="og:image" content="https://bi7khi.github.io/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/image.png">
+<meta property="og:image" content="https://bi7khi.github.io/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/image2.png">
 <meta property="article:published_time" content="2025-09-23T17:27:38.000Z">
 <meta property="article:modified_time" content="2025-09-26T09:13:02.537Z">
 <meta property="article:author" content="BI7KHI">
-<meta property="article:tag" content="web">
 <meta property="article:tag" content="传感器">
 <meta property="article:tag" content="RS485">
 <meta property="article:tag" content="气象">
 <meta property="article:tag" content="单片机">
+<meta property="article:tag" content="web">
 <meta property="article:tag" content="直播应用">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://blog.bi7khi.xyz/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/draw.png">
+<meta name="twitter:image" content="https://bi7khi.github.io/images/RS485%E9%A3%8E%E5%8A%9B%E5%8F%98%E9%80%81%E5%99%A8/draw.png">
 
 <link rel="stylesheet" href="/lib/fancybox/fancybox.css">
 <link rel="stylesheet" href="/lib/mdui_043tiny/mdui.css">
 
 
-<link rel="stylesheet" href="/lib/iconfont/iconfont.css?v=1796350517383">
+<link rel="stylesheet" href="/lib/iconfont/iconfont.css?v=1796351380538">
 
-<link rel="stylesheet" href="/css/style.css?v=1796350517383">
+<link rel="stylesheet" href="/css/style.css?v=1796351380538">
 
 
 
 
     
-        <link rel="stylesheet" href="/custom.css?v=1796350517383">
+        <link rel="stylesheet" href="/custom.css?v=1796351380538">
     
 
 
@@ -51,7 +51,7 @@
 <script src="/lib/lax.min.js" async></script>
 
 
-<script async src="/js/app.js?v=1796350517383"></script>
+<script async src="/js/app.js?v=1796351380538"></script>
 
  
 
@@ -158,7 +158,7 @@ window.MathJax = {
 </div>
 
 
-	<script async src="/js/search.js?v=1796350517384"></script>
+	<script async src="/js/search.js?v=1796351380539"></script>
 
 
 
@@ -563,7 +563,7 @@ window.MathJax = {
 </div>
   
   
-    <script async src="/js/copy-codeblock.js?v=1796350517113"></script>
+    <script async src="/js/copy-codeblock.js?v=1796351380245"></script>
   
 
   

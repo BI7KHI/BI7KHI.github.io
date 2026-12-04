@@ -20,11 +20,11 @@
       
         <tags>
             
-            <tag> 自行车 </tag>
-            
             <tag> 整活 </tag>
             
             <tag> 技术 </tag>
+            
+            <tag> 自行车 </tag>
             
             <tag> 电机电控 </tag>
             
@@ -121,11 +121,11 @@
             
             <tag> 自行车 </tag>
             
+            <tag> 旅行 </tag>
+            
             <tag> 2026 </tag>
             
             <tag> 图库 </tag>
-            
-            <tag> 旅行 </tag>
             
         </tags>
       
@@ -431,8 +431,6 @@
       
         <tags>
             
-            <tag> web </tag>
-            
             <tag> 传感器 </tag>
             
             <tag> RS485 </tag>
@@ -440,6 +438,8 @@
             <tag> 气象 </tag>
             
             <tag> 单片机 </tag>
+            
+            <tag> web </tag>
             
             <tag> 直播应用 </tag>
             
@@ -563,11 +563,11 @@
       
         <tags>
             
-            <tag> 自行车 </tag>
-            
             <tag> 整活 </tag>
             
             <tag> 技术 </tag>
+            
+            <tag> 自行车 </tag>
             
             <tag> 电机电控 </tag>
             
@@ -604,11 +604,11 @@
             
             <tag> 明日方舟 </tag>
             
+            <tag> 自行车 </tag>
+            
             <tag> 摄影 </tag>
             
             <tag> 游戏 </tag>
-            
-            <tag> 自行车 </tag>
             
         </tags>
       
@@ -633,11 +633,11 @@
       
         <tags>
             
+            <tag> web </tag>
+            
             <tag> 第一篇博客 </tag>
             
             <tag> hello world </tag>
-            
-            <tag> web </tag>
             
         </tags>
       
